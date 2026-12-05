@@ -3,20 +3,20 @@
   "endpoints": [
     {
       "id": "Xolo",
-      "url": "http://xololive.watch:8880",
-      "priority": 0,
-      "enabled": false
+      "url": "http://smg4.uk:8880",
+      "priority": 1,
+      "enabled": true
     },
     {
       "id": "MediaTitans",
       "url": "http://mediatitans.live:8880",
-      "priority": 1,
+      "priority": 2,
       "enabled": true
     },
     {
       "id": "AW999",
       "url": "http://aw999.uk:8880",
-      "priority": 2,
+      "priority": 3,
       "enabled": true
     }
   ]
