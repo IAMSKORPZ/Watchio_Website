@@ -2,7 +2,7 @@
   "version": 1,
   "endpoints": [
     {
-      "id": "Xolo",
+      "id": "SMG4",
       "url": "http://smg4.uk:8880",
       "priority": 1,
       "enabled": true
