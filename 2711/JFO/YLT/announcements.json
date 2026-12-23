@@ -54,6 +54,7 @@
                                              "type":  "OPEN_UPDATER",
                                              "label":  "UPDATE NOW"
                                          }
-                          }
+                          },
+                          {"id":"watchio-v0-1-9-patch-notes","title":"What's new in Watchio v0.1.9","body":"Watchio v0.1.9 is here! Faster browsing, more reliable refreshes and smoother playback on phones and TVs.\n\nAfter updating, let Watchio finish preparing your content. It saves your catalogue, TV guide and search index for faster starts next time.\n\nWhat's changed:\n- Fixed crashes during Movies refresh and improved playlist handling.\n- Added scheduled refresh options and retry for failed updates. Manual refresh is still available.\n- Improved search during refresh and fixed keyboard and TV remote focus issues.\n- Fixed TV guide imports, including Brotli-compressed guides.\n- Improved channel switching and recovery after stream interruptions.\n- Fixed download controls and improved resume, queue recovery and checks for incomplete files.\n- Fixed Backup screen crashes and the missing restore password prompt. Improved backup recovery and Fire OS 6 compatibility.\n- Improved Quick Login security and session handling.\n\nAlready on v0.1.9 (build 24)? You're up to date. Otherwise, open Updates below.","publishedAt":"2026-12-23T18:49:00Z","type":"FEATURE","priority":"NORMAL","enabled":true,"dismissible":true,"action":{"type":"OPEN_UPDATER","label":"OPEN UPDATES"}}
                       ]
 }
