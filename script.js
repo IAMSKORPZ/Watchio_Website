@@ -32,3 +32,18 @@ window.addEventListener('keydown', (event) => {
     toggle?.setAttribute('aria-expanded', 'false');
   }
 });
+
+document.querySelectorAll('[data-copy-code]').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const code = button.dataset.copyCode;
+    if (!code) return;
+
+    try {
+      await navigator.clipboard.writeText(code);
+      button.textContent = 'Copied';
+      window.setTimeout(() => { button.textContent = 'Copy code'; }, 1600);
+    } catch {
+      button.textContent = code;
+    }
+  });
+});
